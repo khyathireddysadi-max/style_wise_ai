@@ -1,18 +1,21 @@
-# STYLEWISE AI
-**"YOUR STYLE. YOUR CHOICE. YOUR INTELLIGENCE."**
-*"STYLE SMARTER. LIVE BETTER. WASTE LESS."*
-
-STYLEWISE AI is a portable, modular sustainable and circular fashion platform connecting Customers, Online Sellers, Brand Administrators, Local Shop Owners, Repair Partners, Recycling Partners, and Platform Administrators.
-
-## Quick Start
-- **One-Click Local Website with Live Gemini AI (Windows)**: Double-click `start_local.bat` or run `python local-runtime/server.py` and open `http://127.0.0.1:8765/stylewise` (your `GEMINI_API_KEY` is loaded from `.env`).
-- **Standalone Web App (Netlify / GitHub Pages ready)**: Open `public/index.html` (or root `index.html`). On Netlify, set `GEMINI_API_KEY` in Site Environment Variables to enable `netlify/functions/gemini.mjs`.
-- **Zero-Dependency Local Backend + SQLite**: Run `python3 local-runtime/server.py` (serves `/api/v1/` on `http://127.0.0.1:8765`).
-- **Automated E2E & RBAC Tests**: Run `python3 tests/e2e_local_test.py`.
-
-## Documentation
-- [Setup Guide](docs/SETUP.md)
-- [API Documentation](docs/API_DOCUMENTATION.md)
-- [Database Guide](docs/DATABASE.md)
-- [GitHub, Netlify & Antigravity Deployment Guide](docs/DEPLOYMENT.md)
-- [Security & Privacy](docs/security.md)
+STYLE WISE AI — Breaking the Fashion Industry Loops
+AI-Powered Sustainable and Circular Fashion Ecosystem
+Tagline: STYLE SMARTER. LIVE BETTER. WASTE LESS.
+STYLE WISE AI is a portable, full-stack sustainable and circular fashion platform that unites AI-guided fashion discovery, Smart Digital Wardrobe management, neighborhood Local Shops, and post-purchase resale, repair, and recycling loops with personal fashion finance analytics (Style Impact).
+Core Modules & Capabilities
+Implemented Today (Local Runtime & Standalone Web App)
+Seven-Role Ecosystem & Strict RBAC: CUSTOMER, ONLINE_SELLER, BRAND_ADMIN, LOCAL_SHOP_OWNER, REPAIR_PARTNER, RECYCLING_PARTNER, and PLATFORM_ADMIN, enforced with PBKDF2-HMAC-SHA256 password hashing and HttpOnly session cookies.
+Smart Digital Wardrobe & Outfit Timetable: Upload and organize owned garments across six live statuses (Available, Planned, Washing, With Friend, Under Repair, Stored Away) with Daily, Weekly, and Monthly outfit planning.
+Smart Cart & Order Care: Unified cart, delivery tracking, shared wishlists, complaint & refund workflows, and an AI Buy Advisor.
+AI Size Finder (Rule-Based Estimate): Manual measurement inputs and camera-guided estimates tailored to Slim, Regular, and Relaxed fit preferences (is_estimate: true).
+AI Fashion Intelligence & Event Planner: 19-brand explorer, fashion terminology assistant (local fallback + optional Gemini API), and wardrobe-first event outfit planning.
+AI Fashion Design Studio & Virtual Try-On (Canvas): HTML5 Layer Canvas Editor, parametric collar/sleeve/fabric controls, and photo composite preview.
+Color Combination Analyzer: 10-point color harmony rubric with improvement suggestions.
+Sustainable Marketplace, Local Shops & Circular Care: Multi-category listings, nearby Local Shop discovery with pricing and shop improvement insights, Resale & Return workflows, Repair Partner bookings, and Recycling Partner intakes.
+Style Impact Analytics: Live ownership counts, gross vs. net spending (net of refunds and resale), online vs. local shop channel charts (Chart.js), heuristic spending forecasts, and recorded circular actions.
+Planned Cloud Integrations (Require External API Keys / Hosting)
+Live LLM Fashion Chat: Activates when GEMINI_API_KEY (or OPENAI_API_KEY) is configured.
+Live AI Garment Image Generation: Activates when IMAGE_GEN_API_KEY is configured.
+Pose-Aware Virtual Try-On: Activates when VIRTUAL_TRY_ON_API_URL and VIRTUAL_TRY_ON_API_KEY are configured.
+Cloud Database & Payments: PostgreSQL via Prisma migrations (51 models, 9 enums) and live payment/courier gateways.
+Project Structure
